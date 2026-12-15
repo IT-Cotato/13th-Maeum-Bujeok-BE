@@ -59,7 +59,7 @@ Java 21과 Spring Boot 4.1.0으로 API를 제공합니다. Spring Data JPA로 My
 
 ### 시스템 아키텍처
 
-![마음부적 서비스 시스템 아키텍처](https://github.com/user-attachments/assets/fdcf2b8a-5228-4f69-b7b0-0a4b7e2b363f)
+![마음부적 서비스 구성도. Spring Boot와 RDS MySQL, S3, 외부 서비스 연동 및 GitHub Actions를 통한 EC2 빌드와 실행 흐름](docs/architecture/maeum-runtime.png)
 
 ### 데이터베이스 ERD
 
